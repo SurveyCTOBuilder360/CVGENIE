@@ -1,0 +1,57 @@
+.template4-container {
+  display: flex;
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: 'Tahoma', sans-serif;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.template4-sidebar {
+  width: 30%;
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-right: 2px solid #ddd;
+}
+
+.template4-sidebar h2 {
+  margin-top: 0;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.template4-sidebar p {
+  margin: 5px 0 15px 0;
+  font-size: 14px;
+}
+
+.template4-main {
+  width: 70%;
+  padding: 20px;
+}
+
+.template4-main h1 {
+  margin-top: 0;
+  font-size: 28px;
+}
+
+.template4-main section {
+  margin-bottom: 20px;
+}
+
+.template4-main h2 {
+  font-size: 18px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.template4-item {
+  margin-bottom: 10px;
+}
+
+.template4-item p {
+  margin: 5px 0 0 0;
+  line-height: 1.4;
+}

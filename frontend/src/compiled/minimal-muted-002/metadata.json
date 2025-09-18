@@ -1,0 +1,7 @@
+{
+  "id": "minimal-muted-002",
+  "family": "minimal",
+  "theme": "muted",
+  "sections": ["Header","Summary","Experience","Education","Skills"],
+  "ats_safe": true
+}

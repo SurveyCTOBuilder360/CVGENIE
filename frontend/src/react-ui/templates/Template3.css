@@ -1,0 +1,39 @@
+.template3-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 25px;
+  font-family: 'Georgia', serif;
+  background-color: #fefefe;
+  border: 2px solid #ddd;
+  border-radius: 15px;
+}
+
+.template3-header h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.template3-header p {
+  color: #666;
+  margin: 5px 0 20px 0;
+}
+
+.template3-section {
+  margin-bottom: 20px;
+}
+
+.template3-section h2 {
+  font-size: 20px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.template3-item {
+  margin-bottom: 10px;
+}
+
+.template3-item p {
+  margin: 5px 0 0 0;
+  line-height: 1.4;
+}

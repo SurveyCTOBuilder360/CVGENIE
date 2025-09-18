@@ -1,0 +1,13 @@
+{
+  "id": "minimal-theme-classic-001",
+  "family": "minimal",
+  "theme": "theme-classic.json",
+  "sections": [
+    "Header",
+    "Summary",
+    "Experience",
+    "Education",
+    "Skills"
+  ],
+  "ats_safe": true
+}

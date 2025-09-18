@@ -1,0 +1,24 @@
+{
+  "family": "minimal",
+  "description": "Clean and professional templates for general use",
+  "templates": [
+    {
+      "id": "minimal-classic-01",
+      "name": "Minimal Classic",
+      "jsx": "Header.jsx",
+      "sections": ["Header","Summary","Experience","Education","Skills"],
+      "theme": "theme-classic.json",
+      "ats_safe": true,
+      "previewImage": "path/to/preview.png"
+    },
+    {
+      "id": "minimal-muted-01",
+      "name": "Minimal Muted",
+      "jsx": "Header.jsx",
+      "sections": ["Header","Summary","Experience","Education","Skills"],
+      "theme": "theme-muted.json",
+      "ats_safe": true,
+      "previewImage": "path/to/preview-muted.png"
+    }
+  ]
+}
